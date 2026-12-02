@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T11:44:17Z",
+  "generated_at": "2026-12-02T18:10:46Z",
   "iron_ore": {
-    "price": 90.71,
-    "prev_close": 90.69,
-    "change_pct": 0.022,
-    "date": "2026-11-30"
+    "price": 91.28,
+    "prev_close": 90.71,
+    "change_pct": 0.6284,
+    "date": "2026-12-01"
   }
 }
