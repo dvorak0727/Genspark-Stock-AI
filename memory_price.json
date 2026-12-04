@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-03T08:43:37Z",
+  "generated_at": "2026-12-04T15:41:23Z",
   "dram": {
-    "last_update": "2026-12-03 14:40 (GMT+8)",
+    "last_update": "2026-12-04 18:10 (GMT+8)",
     "items": [
       {
         "name": "DDR5 16Gb (2Gx8) 4800/5600",
         "vendors": "SK Hynix、Samsung",
-        "session_avg": 58.3,
-        "change_pct": -1.19,
+        "session_avg": 57.833,
+        "change_pct": -0.8,
         "trend": "fall"
       },
       {
         "name": "DDR5 16Gb (2Gx8) eTT",
         "vendors": "Samsung",
-        "session_avg": 30.9,
+        "session_avg": 30.85,
         "change_pct": 0.0,
         "trend": "flat"
       },
       {
         "name": "DDR4 16Gb (2Gx8) 3200",
         "vendors": "Samsung、SK Hynix、Micron",
-        "session_avg": 73.875,
-        "change_pct": -1.34,
+        "session_avg": 73.5,
+        "change_pct": -0.51,
         "trend": "fall"
       },
       {
         "name": "DDR4 16Gb (2Gx8) eTT",
         "vendors": "SK Hynix、Samsung、Spectek",
-        "session_avg": 11.8,
-        "change_pct": -1.26,
+        "session_avg": 11.725,
+        "change_pct": -0.64,
         "trend": "fall"
       },
       {
         "name": "DDR4 8Gb (1Gx8) 3200",
         "vendors": "Samsung、SK Hynix、Micron",
-        "session_avg": 41.196,
-        "change_pct": -0.9,
+        "session_avg": 41.107,
+        "change_pct": -0.22,
         "trend": "fall"
       },
       {
         "name": "DDR4 8Gb (1Gx8) eTT",
         "vendors": "SK Hynix、Spectek、Samsung、CXMT",
-        "session_avg": 5.13,
-        "change_pct": -1.16,
+        "session_avg": 5.08,
+        "change_pct": -0.98,
         "trend": "fall"
       },
       {
