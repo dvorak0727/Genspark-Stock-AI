@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T11:15:12Z",
+  "generated_at": "2026-12-11T11:59:48Z",
   "cohr": {
-    "price": 240.76,
-    "prev_close": 230.5,
-    "change_pct": 4.4512,
-    "date": "2026-12-09"
+    "price": 239.19,
+    "prev_close": 240.75999450683594,
+    "change_pct": -0.6521,
+    "date": "2026-12-10"
   }
 }
