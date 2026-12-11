@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-10T11:20:09Z",
+  "generated_at": "2026-12-11T12:06:51Z",
   "sox": {
-    "price": 9228.145,
-    "prev_close": 8933.8203125,
-    "change_pct": 3.2945,
-    "date": "2026-12-09"
+    "price": 8794.945,
+    "prev_close": 9228.1396484375,
+    "change_pct": -4.6943,
+    "date": "2026-12-10"
   },
   "nvda": {
-    "price": 132.82,
-    "prev_close": 129.86000061035156,
-    "change_pct": 2.2794,
-    "date": "2026-12-09"
+    "price": 125.57,
+    "prev_close": 132.82000732421875,
+    "change_pct": -5.4585,
+    "date": "2026-12-10"
   },
   "smci": {
-    "price": 23.87,
-    "prev_close": 22.34000015258789,
-    "change_pct": 6.8487,
-    "date": "2026-12-09"
+    "price": 22.37,
+    "prev_close": 23.8700008392334,
+    "change_pct": -6.284,
+    "date": "2026-12-10"
   }
 }
