@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T11:59:03Z",
+  "generated_at": "2026-12-15T16:40:51Z",
   "lit_etf": {
-    "price": 53.98,
-    "prev_close": 55.2400016784668,
-    "change_pct": -2.281,
-    "date": "2026-12-10"
+    "price": 54.125,
+    "prev_close": 54.040000915527344,
+    "change_pct": 0.1573,
+    "date": "2026-12-15"
   }
 }
