@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-12T00:12:28Z",
+  "generated_at": "2026-12-15T03:14:52Z",
   "dram": {
-    "last_update": "2026-12-11 18:10 (GMT+8)",
+    "last_update": "2026-12-15 11:00 (GMT+8)",
     "items": [
       {
         "name": "DDR5 16Gb (2Gx8) 4800/5600",
         "vendors": "SK Hynix、Samsung",
-        "session_avg": 54.833,
-        "change_pct": -1.79,
+        "session_avg": 53.333,
+        "change_pct": -1.24,
         "trend": "fall"
       },
       {
         "name": "DDR5 16Gb (2Gx8) eTT",
         "vendors": "Samsung",
-        "session_avg": 30.7,
-        "change_pct": -0.16,
+        "session_avg": 30.6,
+        "change_pct": -0.33,
         "trend": "fall"
       },
       {
         "name": "DDR4 16Gb (2Gx8) 3200",
         "vendors": "Samsung、SK Hynix、Micron",
-        "session_avg": 70.625,
-        "change_pct": -1.4,
+        "session_avg": 69.0,
+        "change_pct": -0.9,
         "trend": "fall"
       },
       {
         "name": "DDR4 16Gb (2Gx8) eTT",
         "vendors": "SK Hynix、Samsung、Spectek",
-        "session_avg": 11.15,
-        "change_pct": -1.0,
+        "session_avg": 10.825,
+        "change_pct": -1.37,
         "trend": "fall"
       },
       {
         "name": "DDR4 8Gb (1Gx8) 3200",
         "vendors": "Samsung、SK Hynix、Micron",
-        "session_avg": 40.321,
-        "change_pct": -0.7,
+        "session_avg": 40.143,
+        "change_pct": -0.22,
         "trend": "fall"
       },
       {
         "name": "DDR4 8Gb (1Gx8) eTT",
         "vendors": "SK Hynix、Spectek、Samsung、CXMT",
-        "session_avg": 4.82,
-        "change_pct": -1.27,
+        "session_avg": 4.682,
+        "change_pct": -1.14,
         "trend": "fall"
       },
       {
@@ -55,34 +55,34 @@
     ]
   },
   "nand": {
-    "last_update": "2026-11-30 14:40 (GMT+8)",
+    "last_update": "2026-12-07 14:40 (GMT+8)",
     "items": [
       {
         "name": "SLC 2Gb 256MBx8",
         "vendors": "Samsung,SK Hynix, Micron ,Kioxia",
-        "session_avg": 4.595,
-        "change_pct": 0.59,
-        "trend": "rise"
+        "session_avg": 4.59,
+        "change_pct": -0.11,
+        "trend": "fall"
       },
       {
         "name": "SLC 1Gb 128MBx8",
         "vendors": "Samsung,SK Hynix, Micron ,Kioxia",
         "session_avg": 3.338,
-        "change_pct": 0.6,
-        "trend": "rise"
+        "change_pct": 0.0,
+        "trend": "flat"
       },
       {
         "name": "MLC 64Gb 8GBx8",
         "vendors": "Micron ,Kioxia",
-        "session_avg": 44.902,
-        "change_pct": 0.42,
+        "session_avg": 45.087,
+        "change_pct": 0.41,
         "trend": "rise"
       },
       {
         "name": "MLC 32Gb 4GBx8",
         "vendors": "Micron",
-        "session_avg": 21.067,
-        "change_pct": 0.8,
+        "session_avg": 21.2,
+        "change_pct": 0.63,
         "trend": "rise"
       }
     ]
