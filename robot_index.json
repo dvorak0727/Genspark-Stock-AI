@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T16:50:49Z",
+  "generated_at": "2026-12-16T10:12:59Z",
   "robo_etf": {
-    "price": 66.24,
-    "prev_close": 65.94000244140625,
-    "change_pct": 0.455,
+    "price": 65.66,
+    "prev_close": 66.61000061035156,
+    "change_pct": -1.4262,
     "date": "2026-12-15"
   }
 }
