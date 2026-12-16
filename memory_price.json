@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T03:14:52Z",
+  "generated_at": "2026-12-16T02:49:28Z",
   "dram": {
-    "last_update": "2026-12-15 11:00 (GMT+8)",
+    "last_update": "2026-12-15 18:10 (GMT+8)",
     "items": [
       {
         "name": "DDR5 16Gb (2Gx8) 4800/5600",
         "vendors": "SK Hynix、Samsung",
-        "session_avg": 53.333,
-        "change_pct": -1.24,
+        "session_avg": 53.2,
+        "change_pct": -1.48,
         "trend": "fall"
       },
       {
@@ -41,16 +41,16 @@
       {
         "name": "DDR4 8Gb (1Gx8) eTT",
         "vendors": "SK Hynix、Spectek、Samsung、CXMT",
-        "session_avg": 4.682,
-        "change_pct": -1.14,
+        "session_avg": 4.65,
+        "change_pct": -1.82,
         "trend": "fall"
       },
       {
         "name": "DDR3 4Gb 512Mx8 1600/1866",
         "vendors": "SK Hynix, Micron, Samsung, Nanya",
-        "session_avg": 13.765,
-        "change_pct": 0.0,
-        "trend": "flat"
+        "session_avg": 13.895,
+        "change_pct": 0.94,
+        "trend": "rise"
       }
     ]
   },
