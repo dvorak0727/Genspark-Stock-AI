@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T03:39:58Z",
+  "generated_at": "2026-12-23T03:01:58Z",
   "wti": {
-    "price": 81.46,
-    "prev_close": 81.94000244140625,
-    "change_pct": -0.5858,
-    "date": "2026-12-22"
+    "price": 84.15,
+    "prev_close": 84.33999633789062,
+    "change_pct": -0.2253,
+    "date": "2026-12-23"
   },
   "brent": {
-    "price": 88.42,
-    "prev_close": 90.61000061035156,
-    "change_pct": -2.417,
-    "date": "2026-12-22"
+    "price": 90.95,
+    "prev_close": 93.9000015258789,
+    "change_pct": -3.1416,
+    "date": "2026-12-23"
   }
 }
