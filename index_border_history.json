@@ -31498,5 +31498,530 @@
 "gapPct": -29.24
 }
 ]
+},
+"2026-12-24": {
+"computed_at": "2026-12-25T16:44:56Z",
+"rank50_cap": 324724122864.0,
+"page1": [
+{
+"id": "2330",
+"name": "台積電",
+"marketCap": 54976613736400.0,
+"changePct": 2.66,
+"rank": 1
+},
+{
+"id": "2454",
+"name": "聯發科",
+"marketCap": 5641307533105.0,
+"changePct": 0.14,
+"rank": 2
+},
+{
+"id": "2317",
+"name": "鴻海",
+"marketCap": 3167042961825.0,
+"changePct": 2.51,
+"rank": 3
+},
+{
+"id": "2308",
+"name": "台達電",
+"marketCap": 2688457345515.0,
+"changePct": 4.55,
+"rank": 4
+},
+{
+"id": "3711",
+"name": "日月光投控",
+"marketCap": 2279949335444.0,
+"changePct": 2.32,
+"rank": 5
+},
+{
+"id": "2881",
+"name": "富邦金",
+"marketCap": 1743916936524.0,
+"changePct": -0.8,
+"rank": 6
+},
+{
+"id": "1303",
+"name": "南亞",
+"marketCap": 1455305761581.5,
+"changePct": 0.0,
+"rank": 7
+},
+{
+"id": "2882",
+"name": "國泰金",
+"marketCap": 1400909567224.0,
+"changePct": 1.38,
+"rank": 8
+},
+{
+"id": "2412",
+"name": "中華電",
+"marketCap": 1318765912650.0,
+"changePct": 0.29,
+"rank": 9
+},
+{
+"id": "2382",
+"name": "廣達",
+"marketCap": 1215857719872.0,
+"changePct": 2.25,
+"rank": 10
+},
+{
+"id": "2383",
+"name": "台光電",
+"marketCap": 1164543620500.0,
+"changePct": 5.18,
+"rank": 11
+},
+{
+"id": "2891",
+"name": "中信金",
+"marketCap": 1109722610258.4,
+"changePct": 2.17,
+"rank": 12
+},
+{
+"id": "2303",
+"name": "聯電",
+"marketCap": 1036701207104.0,
+"changePct": 0.24,
+"rank": 13
+},
+{
+"id": "6669",
+"name": "緯穎",
+"marketCap": 978242710825.0,
+"changePct": 8.41,
+"rank": 14
+},
+{
+"id": "2408",
+"name": "南亞科",
+"marketCap": 931555591380.0,
+"changePct": -2.35,
+"rank": 15
+},
+{
+"id": "3037",
+"name": "欣興",
+"marketCap": 922212874176.0,
+"changePct": 5.45,
+"rank": 16
+},
+{
+"id": "3017",
+"name": "奇鋐",
+"marketCap": 917162761275.0,
+"changePct": 9.93,
+"rank": 17
+},
+{
+"id": "2345",
+"name": "智邦",
+"marketCap": 892177456230.0,
+"changePct": 6.35,
+"rank": 18
+},
+{
+"id": "3443",
+"name": "創意",
+"marketCap": 863706766395.0,
+"changePct": 6.88,
+"rank": 19
+},
+{
+"id": "2885",
+"name": "元大金",
+"marketCap": 819839342279.3,
+"changePct": 0.87,
+"rank": 20
+},
+{
+"id": "2887",
+"name": "台新新光金",
+"marketCap": 806193490103.7001,
+"changePct": 2.07,
+"rank": 21
+},
+{
+"id": "6505",
+"name": "台塑化",
+"marketCap": 729688509343.2,
+"changePct": 2.13,
+"rank": 22
+},
+{
+"id": "3653",
+"name": "健策",
+"marketCap": 724977523150.0,
+"changePct": 9.93,
+"rank": 23
+},
+{
+"id": "2395",
+"name": "研華",
+"marketCap": 703770186105.0,
+"changePct": -0.74,
+"rank": 24
+},
+{
+"id": "2327",
+"name": "國巨*",
+"marketCap": 666390493226.0,
+"changePct": 1.25,
+"rank": 25
+},
+{
+"id": "2884",
+"name": "玉山金",
+"marketCap": 650452834285.7001,
+"changePct": -0.81,
+"rank": 26
+},
+{
+"id": "2886",
+"name": "兆豐金",
+"marketCap": 633385252641.4,
+"changePct": 0.0,
+"rank": 27
+},
+{
+"id": "6446",
+"name": "藥華藥",
+"marketCap": 608317395840.0,
+"changePct": -0.35,
+"rank": 28
+},
+{
+"id": "2357",
+"name": "華碩",
+"marketCap": 583066819800.0,
+"changePct": 0.51,
+"rank": 29
+},
+{
+"id": "2603",
+"name": "長榮",
+"marketCap": 554251006976.0,
+"changePct": -0.19,
+"rank": 30
+},
+{
+"id": "2059",
+"name": "川湖",
+"marketCap": 526516322800.0,
+"changePct": 5.84,
+"rank": 31
+},
+{
+"id": "2880",
+"name": "華南金",
+"marketCap": 515157338184.35,
+"changePct": 3.39,
+"rank": 32
+},
+{
+"id": "3008",
+"name": "大立光",
+"marketCap": 506189022390.0,
+"changePct": 0.65,
+"rank": 33
+},
+{
+"id": "3231",
+"name": "緯創",
+"marketCap": 504186810750.0,
+"changePct": 2.44,
+"rank": 34
+}
+],
+"border": [
+{
+"id": "2890",
+"name": "永豐金",
+"marketCap": 503533808740.64996,
+"changePct": 2.19,
+"rank": 35,
+"direction": "out",
+"gapPct": 55.07
+},
+{
+"id": "2301",
+"name": "光寶科",
+"marketCap": 489363169045.0,
+"changePct": 6.97,
+"rank": 36,
+"direction": "out",
+"gapPct": 50.7
+},
+{
+"id": "2883",
+"name": "凱基金",
+"marketCap": 486322647408.75,
+"changePct": 2.14,
+"rank": 37,
+"direction": "out",
+"gapPct": 49.76
+},
+{
+"id": "2892",
+"name": "第一金",
+"marketCap": 468051704557.49994,
+"changePct": -0.31,
+"rank": 38,
+"direction": "out",
+"gapPct": 44.14
+},
+{
+"id": "3045",
+"name": "台灣大",
+"marketCap": 467456820019.0,
+"changePct": 0.0,
+"rank": 39,
+"direction": "out",
+"gapPct": 43.96
+},
+{
+"id": "2344",
+"name": "華邦電",
+"marketCap": 463080147676.19995,
+"changePct": -1.9,
+"rank": 40,
+"direction": "out",
+"gapPct": 42.61
+},
+{
+"id": "7769",
+"name": "鴻勁",
+"marketCap": 440828500000.0,
+"changePct": 0.2,
+"rank": 41,
+"direction": "out",
+"gapPct": 35.75
+},
+{
+"id": "1216",
+"name": "統一",
+"marketCap": 437515187417.0,
+"changePct": 0.0,
+"rank": 42,
+"direction": "out",
+"gapPct": 34.73
+},
+{
+"id": "2379",
+"name": "瑞昱",
+"marketCap": 427875492030.0,
+"changePct": -3.04,
+"rank": 43,
+"direction": "out",
+"gapPct": 31.77
+},
+{
+"id": "5880",
+"name": "合庫金",
+"marketCap": 393787528256.5,
+"changePct": 0.0,
+"rank": 44,
+"direction": "out",
+"gapPct": 21.27
+},
+{
+"id": "2360",
+"name": "致茂",
+"marketCap": 380169693348.0,
+"changePct": 2.76,
+"rank": 45,
+"direction": "out",
+"gapPct": 17.07
+},
+{
+"id": "1301",
+"name": "台塑",
+"marketCap": 375578706079.0,
+"changePct": 1.37,
+"rank": 46,
+"direction": "out",
+"gapPct": 15.66
+},
+{
+"id": "4904",
+"name": "遠傳",
+"marketCap": 364378241057.0,
+"changePct": -0.98,
+"rank": 47,
+"direction": "out",
+"gapPct": 12.21
+},
+{
+"id": "3661",
+"name": "世芯-KY",
+"marketCap": 356439864000.0,
+"changePct": -1.79,
+"rank": 48,
+"direction": "out",
+"gapPct": 9.77
+},
+{
+"id": "1326",
+"name": "台化",
+"marketCap": 352257296089.10004,
+"changePct": 1.18,
+"rank": 49,
+"direction": "out",
+"gapPct": 8.48
+},
+{
+"id": "2368",
+"name": "金像電",
+"marketCap": 324724122864.0,
+"changePct": 4.26,
+"rank": 50,
+"direction": "out",
+"gapPct": 0.0
+},
+{
+"id": "2207",
+"name": "和泰車",
+"marketCap": 313648858384.0,
+"changePct": -0.18,
+"rank": 51,
+"direction": "in",
+"gapPct": -3.41
+},
+{
+"id": "4958",
+"name": "臻鼎-KY",
+"marketCap": 298071392587.5,
+"changePct": 0.77,
+"rank": 52,
+"direction": "in",
+"gapPct": -8.21
+},
+{
+"id": "8046",
+"name": "南電",
+"marketCap": 296913041276.5,
+"changePct": 3.26,
+"rank": 53,
+"direction": "in",
+"gapPct": -8.56
+},
+{
+"id": "2615",
+"name": "萬海",
+"marketCap": 289033068179.0,
+"changePct": 0.49,
+"rank": 54,
+"direction": "in",
+"gapPct": -10.99
+},
+{
+"id": "3036",
+"name": "文曄",
+"marketCap": 288834299539.5,
+"changePct": 8.33,
+"rank": 55,
+"direction": "in",
+"gapPct": -11.05
+},
+{
+"id": "2801",
+"name": "彰銀",
+"marketCap": 276781530536.55,
+"changePct": -0.22,
+"rank": 56,
+"direction": "in",
+"gapPct": -14.76
+},
+{
+"id": "2002",
+"name": "中鋼",
+"marketCap": 272999838297.95,
+"changePct": 0.0,
+"rank": 57,
+"direction": "in",
+"gapPct": -15.93
+},
+{
+"id": "3034",
+"name": "聯詠",
+"marketCap": 267230511953.0,
+"changePct": -0.34,
+"rank": 58,
+"direction": "in",
+"gapPct": -17.71
+},
+{
+"id": "3044",
+"name": "健鼎",
+"marketCap": 253342042836.0,
+"changePct": 1.15,
+"rank": 59,
+"direction": "in",
+"gapPct": -21.98
+},
+{
+"id": "2618",
+"name": "長榮航",
+"marketCap": 246260261676.0,
+"changePct": -0.22,
+"rank": 60,
+"direction": "in",
+"gapPct": -24.16
+},
+{
+"id": "3481",
+"name": "群創",
+"marketCap": 243940949444.8,
+"changePct": -0.98,
+"rank": 61,
+"direction": "in",
+"gapPct": -24.88
+},
+{
+"id": "5876",
+"name": "上海商銀",
+"marketCap": 243301359923.05,
+"changePct": -0.8,
+"rank": 62,
+"direction": "in",
+"gapPct": -25.07
+},
+{
+"id": "3665",
+"name": "貿聯-KY",
+"marketCap": 229679040750.0,
+"changePct": 0.44,
+"rank": 63,
+"direction": "in",
+"gapPct": -29.27
+},
+{
+"id": "4938",
+"name": "和碩",
+"marketCap": 224202201082.6,
+"changePct": 0.84,
+"rank": 64,
+"direction": "in",
+"gapPct": -30.96
+},
+{
+"id": "2313",
+"name": "華通",
+"marketCap": 220236975136.5,
+"changePct": 4.39,
+"rank": 65,
+"direction": "in",
+"gapPct": -32.18
+}
+]
 }
 }
