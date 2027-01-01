@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T19:31:20Z",
+  "generated_at": "2027-01-01T16:58:25Z",
   "scfi": {
-    "prev_date": "2026-12-18",
-    "curr_date": "2026-12-25",
-    "prev_index": 3812.91,
-    "curr_index": 3881.2,
-    "change": 68.29,
-    "change_pct": 1.791
+    "prev_date": "2026-12-25",
+    "curr_date": "2026-12-31",
+    "prev_index": 3881.2,
+    "curr_index": 4047.99,
+    "change": 166.79,
+    "change_pct": 4.2974
   }
 }
