@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T03:39:31Z",
+  "generated_at": "2027-01-01T03:44:47Z",
   "gold": {
-    "price": 3580.3,
-    "prev_close": 3618.6,
-    "change_pct": -1.0584,
+    "price": 3588.9,
+    "prev_close": 3603.1,
+    "change_pct": -0.3941,
     "date": "2026-12-31"
   },
   "us10y": {
-    "rate": 5.056,
-    "prev_rate": 5.064000129699707,
-    "change_pct": -0.158,
-    "date": "2026-12-30"
+    "rate": 5.2,
+    "prev_rate": 5.056000232696533,
+    "change_pct": 2.8481,
+    "date": "2026-12-31"
   }
 }
